@@ -1,20 +1,25 @@
-"use client"
-import About from "@/components/pages/about";
-import Experience from "@/components/pages/experience";
-import Blogs from "@/components/pages/blogs";
-import Projects from '@/components/pages/projects';
+import Hero from "@/components/site/hero";
+import Marquee from "@/components/site/marquee";
+import Stats from "@/components/site/stats";
+import About from "@/components/site/about";
+import Experience from "@/components/site/experience";
+import Projects from "@/components/site/projects";
+import Writing from "@/components/site/writing";
+import Contact from "@/components/site/contact";
+import Footer from "@/components/site/footer";
 
 export default function Home() {
   return (
     <>
-      {/* About Me */}
+      <Hero />
+      <Marquee />
+      <Stats />
       <About />
-      {/* My Experience */}
       <Experience />
-      {/* My Projects */}
       <Projects />
-      {/* My Blogs */}
-      <Blogs />
+      <Writing />
+      <Contact />
+      <Footer />
     </>
   );
 }

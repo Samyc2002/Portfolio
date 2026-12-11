@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Samriddha Chattopadhyay — Portfolio
 
-## Getting Started
+A recruiter-first personal site for Samriddha Chattopadhyay, a full-stack engineer at PayPal. The page tells the story in one scroll: what I build, where I have worked, what I have shipped, and how to get in touch.
 
-First, run the development server:
+## Stack
+
+- **Next.js 15** with the App Router
+- **React 19**
+- **Tailwind CSS 3** with custom design tokens
+- **Framer Motion** for entrance, scroll, and interaction animation
+- **Lucide** icons and **Sonner** toasts
+- **Medium RSS** for the writing section
+
+## What is on the page
+
+1. **Hero** with masked type reveals, a pointer spotlight, a tilting portrait card, and floating detail chips.
+2. **Stats strip** with counters that run when the section enters view.
+3. **About** with a sticky profile rail, working principles, and a grouped toolkit.
+4. **Experience** with animated company tabs, an expanding detail panel, and education, awards, and leadership cards.
+5. **Projects** as a bento grid with hover depth and links to GitHub.
+6. **Writing** with live Medium articles and a designed fallback if the feed is unavailable.
+7. **Contact** with a copy-to-clipboard email, résumé download, local IST clock, and social links.
+
+The layout respects `prefers-reduced-motion`, keeps native keyboard focus, and ships a skip link.
+
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev     # local development with Turbopack
+npm run build   # production build
+npm run start   # serve the production build
+npm run lint    # lint the project
+```
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/
+  layout.js               metadata, fonts, JSON-LD, shell
+  page.js                 section composition
+  globals.css             tokens, texture, reduced-motion rules
+components/
+  site/                   redesigned portfolio sections
+    hero.jsx
+    about.jsx
+    experience.jsx
+    projects.jsx
+    writing.jsx
+    contact.jsx
+    navbar.jsx
+    footer.jsx
+    reveal.jsx            shared scroll-reveal primitives
+    magnetic.jsx          magnetic hover wrapper
+    tilt.jsx              3D portrait tilt
+    counter.jsx           in-view counter
+  ui/                     existing shadcn-style primitives
+lib/
+  data.js                 profile, experience, projects, stats, skills
+public/
+  avatar.png              portrait
+  Samriddha_Chattopadhyay_2025.pdf
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Editing content
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Most copy and data live in `lib/data.js`. Update the `profile`, `stats`, `skillGroups`, `projects`, and experience arrays there. Replace `public/avatar.png` to change the portrait, and replace the PDF to update the résumé.
 
-## Deploy on Vercel
+Section copy lives in the matching component under `components/site/`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Writing feed
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`components/site/writing.jsx` reads the public Medium feed through `api.rss2json.com`. If the request fails, the section shows a fallback card that links to Medium, so the page never breaks.
+
+## Deployment
+
+The site builds as a static page and deploys to Vercel without extra configuration. Run `npm run build` before shipping.
+
+Built with Next.js, Tailwind CSS, and Framer Motion.
