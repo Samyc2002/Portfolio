@@ -15,7 +15,7 @@ export default function SectionHeading({
           <span className="h-px w-10 bg-white/20" />
           <span className="eyebrow">
             <span className="h-1.5 w-1.5 rounded-full bg-lime" />
-            {index ? <span className="text-white/35">{index} — </span> : null}
+            {index ? <span className="text-white/35">{index} / </span> : null}
             {eyebrow}
           </span>
         </div>

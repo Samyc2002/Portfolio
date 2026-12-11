@@ -94,6 +94,12 @@ export default {
 				blink: {
 					'0%, 49%': { opacity: '1' },
 					'50%, 100%': { opacity: '0' }
+				},
+				drift: {
+					'0%': { transform: 'translate3d(0, 24px, 0)', opacity: '0' },
+					'18%': { opacity: '0.5' },
+					'82%': { opacity: '0.35' },
+					'100%': { transform: 'translate3d(16px, -120px, 0)', opacity: '0' }
 				}
 			},
 			animation: {
@@ -104,7 +110,8 @@ export default {
 				'aurora-one': 'aurora-one 18s ease-in-out infinite',
 				'aurora-two': 'aurora-two 22s ease-in-out infinite',
 				'spin-slow': 'spin-slow 26s linear infinite',
-				blink: 'blink 1.1s step-end infinite'
+				blink: 'blink 1.1s step-end infinite',
+				drift: 'drift 20s linear infinite'
 			}
 		}
 	},

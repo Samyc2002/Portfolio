@@ -41,7 +41,8 @@ const chips = [
   },
   {
     label: "4+ years",
-    className: "right-[-6%] top-[31%] sm:right-[-12%] lg:hidden xl:right-[-12%] xl:flex",
+    className:
+      "right-[-6%] top-[31%] sm:right-[-12%] lg:hidden xl:right-[-12%] xl:flex",
     delay: 0.6,
   },
   {
@@ -51,7 +52,8 @@ const chips = [
   },
   {
     label: "Backend leaning",
-    className: "bottom-[10%] right-[-4%] sm:right-[-9%] lg:hidden xl:right-[-9%] xl:flex",
+    className:
+      "bottom-[10%] right-[-4%] sm:right-[-9%] lg:hidden xl:right-[-9%] xl:flex",
     delay: 1.8,
   },
 ];
@@ -136,9 +138,9 @@ export default function Hero() {
             transition={{ duration: 0.8, ease: EASE, delay: 0.46 }}
             className="mt-7 max-w-lg text-balance text-[15px] leading-relaxed text-muted-foreground sm:text-base"
           >
-            Since 2021, I&apos;ve been turning complex systems into products people
-            never have to think about — across payments, cloud security, and
-            real-time collaboration.
+            Since 2020, I&apos;ve been turning complex systems into products
+            people never have to think about, across payments, cloud security,
+            and real-time collaboration.
           </motion.p>
 
           <motion.div
@@ -183,7 +185,9 @@ export default function Hero() {
                   <a
                     key={social.label}
                     href={social.href}
-                    target={social.href.startsWith("mailto") ? undefined : "_blank"}
+                    target={
+                      social.href.startsWith("mailto") ? undefined : "_blank"
+                    }
                     rel="noreferrer"
                     aria-label={social.label}
                     className="group grid h-9 w-9 place-items-center rounded-full border border-transparent text-white/45 transition-all duration-300 hover:border-white/10 hover:bg-white/[0.05] hover:text-lime"
@@ -265,8 +269,8 @@ export default function Hero() {
                     </div>
                     <div className="mt-4 flex items-center justify-between border-t border-white/[0.09] pt-3">
                       <p className="font-mono text-[10px] text-white/40">
-                        <span className="text-lime">$</span> currently shipping at{" "}
-                        <span className="text-white/70">paypal</span>
+                        <span className="text-lime">$</span> currently shipping
+                        at <span className="text-white/70">paypal</span>
                         <span className="animate-blink">_</span>
                       </p>
                       <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-white/25">
@@ -314,7 +318,11 @@ export default function Hero() {
               <motion.span
                 className="absolute inset-x-0 h-1/2 bg-lime"
                 animate={reduce ? undefined : { y: ["-120%", "240%"] }}
-                transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut" }}
+                transition={{
+                  duration: 2.2,
+                  repeat: Infinity,
+                  ease: "easeInOut",
+                }}
               />
             </span>
             Scroll to explore

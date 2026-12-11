@@ -1,6 +1,7 @@
 import { Inter, Instrument_Serif } from "next/font/google";
 import Navbar from "@/components/site/navbar";
 import ScrollProgress from "@/components/site/scroll-progress";
+import ScrollAmbience from "@/components/site/scroll-ambience";
 import { Toaster } from "@/components/ui/sonner";
 import { profile } from "@/lib/data";
 import "./globals.css";
@@ -20,7 +21,7 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata = {
-  title: "Samriddha Chattopadhyay — Software Engineer",
+  title: "Samriddha Chattopadhyay | Software Engineer",
   description:
     "Full-stack engineer at PayPal. I build fast, reliable products across payments, cloud security, and real-time collaboration.",
   keywords: [
@@ -35,7 +36,7 @@ export const metadata = {
   ],
   authors: [{ name: profile.name }],
   openGraph: {
-    title: "Samriddha Chattopadhyay — Software Engineer",
+    title: "Samriddha Chattopadhyay | Software Engineer",
     description:
       "Full-stack engineer at PayPal building fast, reliable products across payments, cloud security, and real-time collaboration.",
     type: "website",
@@ -43,7 +44,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Samriddha Chattopadhyay — Software Engineer",
+    title: "Samriddha Chattopadhyay | Software Engineer",
     description:
       "Full-stack engineer at PayPal building fast, reliable products across payments, cloud security, and real-time collaboration.",
   },
@@ -96,6 +97,7 @@ export default function RootLayout({ children }) {
           Skip to content
         </a>
         <ScrollProgress />
+        <ScrollAmbience />
         <Navbar />
         <main id="main">{children}</main>
         <div className="noise-overlay" aria-hidden="true" />

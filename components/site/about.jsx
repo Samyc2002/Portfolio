@@ -15,7 +15,7 @@ export default function About() {
                   <span className="h-px w-10 bg-white/20" />
                   <span className="eyebrow">
                     <span className="h-1.5 w-1.5 rounded-full bg-lime" />
-                    <span className="text-white/35">01 — </span>
+                    <span className="text-white/35">01 / </span>
                     About
                   </span>
                 </div>
@@ -82,7 +82,7 @@ export default function About() {
             <Reveal>
               <p className="max-w-2xl text-balance text-[22px] leading-[1.45] tracking-[-0.02em] text-white/90 sm:text-[26px]">
                 Hi, I&apos;m Samriddha. I started out building websites in 2021.
-                Somewhere along the way I fell for the parts you don&apos;t see —
+                Somewhere along the way I fell for the parts you don&apos;t see:
                 <span className="text-lime"> the schemas, the sockets, the milliseconds.</span>
               </p>
             </Reveal>
@@ -92,7 +92,7 @@ export default function About() {
                 <p>
                   I began as a web developer and shipped my first MERN stack
                   project in 2021. Since then I&apos;ve moved closer to the
-                  backend and spend most of my day in a terminal — designing APIs,
+                  backend and spend most of my day in a terminal, designing APIs,
                   untangling data models, and making slow things fast.
                 </p>
               </Reveal>

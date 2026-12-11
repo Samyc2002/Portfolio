@@ -52,7 +52,7 @@ export default function Contact() {
       toast.success("Email copied", { description: profile.email });
       setTimeout(() => setCopied(false), 2200);
     } catch {
-      toast.error("Couldn't copy — use the mail link instead.");
+      toast.error("Couldn't copy. Use the mail link instead.");
     }
   }
 

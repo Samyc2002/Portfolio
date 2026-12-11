@@ -88,7 +88,7 @@ export default function Writing() {
                 <span className="font-serif italic text-white/55"> the build.</span>
               </>
             }
-            description="I write about the things I break, fix, and learn along the way — mostly backend, tooling, and the occasional rabbit hole."
+            description="I write about the things I break, fix, and learn along the way: mostly backend, tooling, and the occasional rabbit hole."
           />
           <Reveal delay={0.1}>
             <a
@@ -142,7 +142,7 @@ export default function Writing() {
                     Technical writing lives on my Medium profile.
                   </h3>
                   <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
-                    Lessons from building real products — performance, APIs,
+                    Lessons from building real products: performance, APIs,
                     debugging, and the occasional deep dive. The feed is taking a
                     nap; the articles are still there.
                   </p>

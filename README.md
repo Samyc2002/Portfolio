@@ -1,4 +1,4 @@
-# Samriddha Chattopadhyay — Portfolio
+# Samriddha Chattopadhyay | Portfolio
 
 A recruiter-first personal site for Samriddha Chattopadhyay, a full-stack engineer at PayPal. The page tells the story in one scroll: what I build, where I have worked, what I have shipped, and how to get in touch.
 

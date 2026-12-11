@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Download, Menu, X } from "lucide-react";
 import { profile } from "@/lib/data";
 import { EASE } from "@/components/site/reveal";
+import Image from "next/image";
 
 const links = [
   { label: "About", id: "about" },
@@ -39,7 +40,7 @@ export default function Navbar() {
           .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
         if (visible) setActive(visible.target.id);
       },
-      { rootMargin: "-25% 0px -55% 0px", threshold: [0.01, 0.2, 0.5] }
+      { rootMargin: "-25% 0px -55% 0px", threshold: [0.01, 0.2, 0.5] },
     );
 
     sections.forEach((section) => observer.observe(section));
@@ -67,10 +68,10 @@ export default function Navbar() {
             <a
               href="#top"
               className="group flex items-center gap-2.5 rounded-full py-1 pl-1 pr-2"
-              aria-label={`${profile.shortName} — back to top`}
+              aria-label={`${profile.shortName}: back to top`}
             >
-              <span className="grid h-8 w-8 place-items-center rounded-full border border-white/15 bg-white/[0.04] text-[13px] font-semibold tracking-tight transition-colors group-hover:border-lime/50 group-hover:text-lime">
-                S
+              <span className="relative grid h-8 w-8 place-items-center text-[13px] font-semibold tracking-tight transition-colors group-hover:border-lime/50 group-hover:text-lime">
+                <Image src="/Logo.png" alt={profile.name} fill />
               </span>
               <span className="text-[15px] font-medium tracking-tight">
                 samy<span className="text-lime">.</span>
@@ -92,7 +93,11 @@ export default function Navbar() {
                     <motion.span
                       layoutId="nav-pill"
                       className="absolute inset-0 rounded-full border border-white/[0.08] bg-white/[0.06]"
-                      transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 380,
+                        damping: 32,
+                      }}
                     />
                   ) : null}
                   <span className="relative z-10">{link.label}</span>
@@ -172,7 +177,11 @@ export default function Navbar() {
                   onClick={() => setOpen(false)}
                   initial={{ opacity: 0, y: 26 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.08 + index * 0.06, duration: 0.6, ease: EASE }}
+                  transition={{
+                    delay: 0.08 + index * 0.06,
+                    duration: 0.6,
+                    ease: EASE,
+                  }}
                   className="group flex items-baseline gap-4 border-b border-white/[0.07] py-4"
                 >
                   <span className="font-mono text-[11px] text-white/30">

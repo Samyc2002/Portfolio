@@ -29,7 +29,7 @@ function formatDate(value) {
 }
 
 function formatRange(from, to) {
-  return `${formatDate(from)} — ${to ? formatDate(to) : "Present"}`;
+  return `${formatDate(from)} - ${to ? formatDate(to) : "Present"}`;
 }
 
 function formatDuration(from, to) {
@@ -210,7 +210,7 @@ export default function Experience() {
                           )}
                         </div>
                         <p className="max-w-md text-[12.5px] leading-relaxed text-white/35">
-                          The full story — roles, systems, and numbers — is in the
+                          The full story (roles, systems, and numbers) is in the
                           résumé, or just ask.
                         </p>
                       </div>

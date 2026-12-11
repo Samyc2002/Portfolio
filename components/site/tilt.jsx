@@ -26,7 +26,7 @@ export default function Tilt({ children, className, max = 8 }) {
   });
   const glareX = useTransform(px, [0, 1], ["0%", "100%"]);
   const glareY = useTransform(py, [0, 1], ["0%", "100%"]);
-  const glare = useMotionTemplate`radial-gradient(420px circle at ${glareX} ${glareY}, rgba(255,255,255,0.16), transparent 55%)`;
+  const glare = useMotionTemplate`radial-gradient(360px circle at ${glareX} ${glareY}, rgba(255,255,255,0.1), transparent 60%)`;
 
   function handleMove(event) {
     if (reduce || !ref.current || event.pointerType === "touch") return;
@@ -54,7 +54,7 @@ export default function Tilt({ children, className, max = 8 }) {
         {children}
         <motion.div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 z-20 rounded-[inherit]"
+          className="pointer-events-none absolute inset-0 z-20 overflow-hidden rounded-[2rem]"
           style={{ background: glare, opacity: hovered ? 1 : 0 }}
           transition={{ opacity: { duration: 0.4 } }}
         />
