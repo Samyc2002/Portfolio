@@ -45,7 +45,7 @@ export default function ScrollAmbience() {
       <div className="absolute inset-0 [mask-image:radial-gradient(ellipse_65%_55%_at_50%_45%,black,transparent_80%)]">
         <motion.div
           style={reduce ? undefined : { y: gridY }}
-          className="absolute inset-x-0 -bottom-40 -top-40 grid-lines opacity-[0.45]"
+          className="absolute inset-x-0 -inset-y-72 grid-lines opacity-[0.45]"
         />
       </div>
 
